@@ -1,17 +1,153 @@
+
+
+/* =========================================
+   1. RESET Y VARIABLES GLOBALES
+   ========================================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-root {
+:root {
     --color-fondo: #3b141c;
     --color-acento: #f3961c;
     --color-texto: #ffffff;
     --color-texto-oscuro: #1a090d;
+    --fuente-principal: "Courier New", Courier, monospace;
+    --fuente-manuscrita: 'Kaushan Script', cursive;
 }
+
 body {
     font-family: var(--fuente-principal);
     background-color: var(--color-fondo);
     color: var(--color-texto);
+}
+
+/* =========================================
+   2. CONTENEDOR PRINCIPAL
+   ========================================= */
+.header {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-fondo);
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* =========================================
+   3. BARRA DE NAVEGACIÓN
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+.logo {
+    color: var(--color-texto);
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.nav-link {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-acento);
+}
+
+/* =========================================
+   4. SECCIÓN DE BIENVENIDA (HERO)
+   ========================================= */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    gap: 2rem;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    font-family: var(--fuente-manuscrita);
+    color: var(--color-acento);
+    font-size: 2.3rem;
+    font-weight: normal;
+    margin-bottom: 0.8rem;
+}
+
+.hero-title {
+    font-size: 2.6rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+}
+
+.hero-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    color: #e6e6e6;
+}
+
+/* =========================================
+   5. BOTONES
+   ========================================= */
+.hero-buttons {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-texto-oscuro);
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border: 2px solid var(--color-acento);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--color-texto);
+}
+
+/* =========================================
+   6. COLUMNA DE IMAGEN
+   ========================================= */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
 }
